@@ -28,7 +28,7 @@ Pig removes neutral ratings from Amazon reviews and Hive ranks word counts. The 
 
 Logistic regression inside the database: 78.73% accuracy against 73.46% from always predicting no churn. It caught 49% of churners.
 
-[Cleaning SQL](postgres_churn/clean_churn.sql) | [Report](postgres_churn/Postgres_and_madlib.pdf)
+[Cleaning SQL](postgre_churn/clean_churn.sql) | [Report](postgre_churn/Postgres_and_madlib.pdf)
 
 ## Limitations
 - The review word counts should not be read as customer opinion. PigStorage(',') splits on commas inside quoted fields, which likely shifts the columns.
